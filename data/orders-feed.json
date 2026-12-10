@@ -1,0 +1,33 @@
+{
+  "orders": [
+    {
+      "id": "ORD-2001",
+      "customer": { "email": "isla.reid@example.com" },
+      "placed_at": "2026-03-07T09:30:00Z",
+      "total": { "amount_cents": 4599, "currency": "GBP" },
+      "status": "paid"
+    },
+    {
+      "id": "ORD-2002",
+      "customer": { "email": "jo.king@example.com" },
+      "placed_at": "2026-03-08T00:30:00+01:00",
+      "total": { "amount_cents": 1250, "currency": "eur" },
+      "status": "placed"
+    },
+    {
+      "id": "ORD-1005",
+      "customer": { "email": "finn.walsh@example.com" },
+      "placed_at": "2026-03-05T14:00:00Z",
+      "total": { "amount_cents": 12000, "currency": "USD" },
+      "status": "cancelled"
+    },
+    {
+      "id": "ORD-2003",
+      "customer": null,
+      "placed_at": "yesterday",
+      "total": { "amount_cents": 12.5, "currency": "GBP" },
+      "status": "lost"
+    },
+    "ORD-2004"
+  ]
+}

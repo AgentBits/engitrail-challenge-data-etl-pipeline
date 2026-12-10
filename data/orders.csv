@@ -1,0 +1,9 @@
+order_id,customer_email,order_date,currency,amount,status
+ORD-1001,ana.lima@example.com,2026-03-01,GBP,24.50,paid
+ ord-1002 , Ben.Okafor@Example.com ,2026-03-02,gbp,9.99,PAID
+ORD-1003,chloe@example.com,2026-03-03,EUR,"1,200.00",placed
+ORD-1004,dev.patel@example.com,2026-02-30,GBP,15,shipped
+,eve@example,2026-03-04,JPY,5.00,paid
+ORD-1005,finn.walsh@example.com,2026-03-05,USD,120.00,shipped
+ORD-1006,grace.hall@example.com,2026-03-12,GBP,30.00,placed
+ORD-1007,hari.rao@example.com,2026-03-06,GBP,0.29,paid
